@@ -5,19 +5,180 @@
   <meta name="viewport" content="width=device-width,initial-scale=1">
   <title>Privacy Policy — Video Director Studio</title>
   <style>
-    body{font:16px/1.6 system-ui,-apple-system,sans-serif;max-width:760px;margin:48px auto;padding:0 20px;color:#111827;background:#ffffff}
-    h1{font-size:1.85rem;margin-bottom:.25rem}
-    h2{font-size:1.15rem;margin-top:1.75rem}
-    .meta{color:#4b5563;font-size:.95rem;margin-bottom:1.5rem}
-    code{background:#f3f4f6;padding:2px 6px;border-radius:4px}
-  </style>
+:root {
+  --bg: #0b0e14;
+  --surface: #131823;
+  --surface-2: #19202e;
+  --border: #263044;
+  --text: #eef2f7;
+  --muted: #9aa7bd;
+  --accent: #f59e0b;
+  --accent-soft: rgba(245, 158, 11, 0.14);
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  font: 16px/1.65 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  color: var(--text);
+  background: radial-gradient(circle at 20% 0%, #171f31 0%, var(--bg) 55%);
+  min-height: 100vh;
+}
+a { color: #fbbf24; text-decoration: none; }
+a:hover { text-decoration: underline; }
+.wrap { max-width: 960px; margin: 0 auto; padding: 0 24px; }
+header {
+  border-bottom: 1px solid var(--border);
+  background: rgba(11, 14, 20, 0.9);
+  position: sticky;
+  top: 0;
+  backdrop-filter: blur(8px);
+}
+.nav {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 16px 0;
+}
+.brand {
+  font-weight: 700;
+  font-size: 1.05rem;
+  color: var(--text);
+  letter-spacing: -0.01em;
+}
+.brand span { color: var(--accent); }
+.nav-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  font-size: 0.95rem;
+}
+.nav-links a { color: var(--text); font-weight: 500; }
+.hero { padding: 56px 0 32px; }
+.badge {
+  display: inline-block;
+  padding: 5px 12px;
+  border-radius: 999px;
+  background: var(--accent-soft);
+  color: #fcd34d;
+  border: 1px solid rgba(245, 158, 11, 0.35);
+  font-size: 0.85rem;
+  font-weight: 600;
+  margin-bottom: 16px;
+}
+h1 {
+  font-size: clamp(1.9rem, 4vw, 2.75rem);
+  line-height: 1.15;
+  margin: 0 0 16px;
+  letter-spacing: -0.02em;
+}
+.lead {
+  font-size: 1.12rem;
+  color: var(--muted);
+  max-width: 720px;
+  margin: 0 0 28px;
+}
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 18px;
+  margin: 24px 0 40px;
+}
+.card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  padding: 22px;
+}
+.card h2, .card h3 { margin: 0 0 8px; font-size: 1.08rem; color: var(--text); }
+.card p { margin: 0; color: var(--muted); font-size: 0.95rem; }
+.panel {
+  background: var(--surface-2);
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  padding: 24px;
+  margin: 24px 0 40px;
+}
+.panel h2 { margin: 0 0 12px; font-size: 1.25rem; }
+.panel ul { margin: 0; padding-left: 20px; color: var(--muted); }
+.panel li + li { margin-top: 8px; }
+.doc { padding: 40px 0; max-width: 780px; }
+.doc h1 { font-size: 2rem; margin-bottom: 8px; }
+.doc .meta { color: var(--muted); font-size: 0.95rem; margin-bottom: 28px; }
+.doc h2 { font-size: 1.2rem; margin: 28px 0 8px; color: #fde68a; }
+.doc p, .doc li { color: #d5dce6; }
+code {
+  background: #1c2434;
+  border: 1px solid var(--border);
+  padding: 2px 6px;
+  border-radius: 5px;
+  font-size: 0.9em;
+}
+footer {
+  border-top: 1px solid var(--border);
+  padding: 28px 0 40px;
+  margin-top: 40px;
+  color: var(--muted);
+  font-size: 0.92rem;
+}
+.footer-row {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 14px;
+  align-items: center;
+}
+.footer-links { display: flex; flex-wrap: wrap; gap: 18px; }
+</style>
 </head>
 <body>
-<h1>Privacy Policy — Video Director Studio</h1>
-<p class="meta"><strong>Effective Date:</strong> December 6, 2026 &middot; <strong>Operator:</strong> blagoslov333-cloud (<a href="mailto:blagoslov333@gmail.com">blagoslov333@gmail.com</a>)</p>
-<h2>1. Local-First Data Architecture</h2><p>Video Director Studio runs locally on your computer. We do not operate a central server collecting your personal data and never sell or share your TikTok data with third parties.</p>
-<h2>2. Information Accessed via TikTok APIs</h2><p>With your explicit OAuth2 authorization, the app uses approved scopes (<code>user.info.basic</code>, <code>user.info.stats</code>, <code>video.list</code>, <code>video.upload</code>, and optional <code>video.manage</code>) solely to show local analytics and send user-approved drafts to your TikTok account.</p>
-<h2>3. Storage, Retention &amp; Deletion</h2><p>Tokens and metrics stay strictly on your local disk under <code>~/.video-director-studio/tiktok/</code>. Delete that folder and revoke app access in TikTok Security Settings anytime to remove all data.</p>
-<h2>4. Contact</h2><p>Contact: <a href="mailto:blagoslov333@gmail.com">blagoslov333@gmail.com</a></p>
+  <header>
+    <div class="wrap nav">
+      <a class="brand" href="./">Video Director <span>Studio</span></a>
+      <nav class="nav-links" aria-label="Primary">
+        <a href="./">Overview</a>
+        <a href="./terms.html">Terms of Service</a>
+        <a href="./privacy.html" aria-current="page">Privacy Policy</a>
+        <a href="https://github.com/blagoslov333-cloud/video-director-studio-legal" target="_blank" rel="noopener">Source Repository</a>
+      </nav>
+    </div>
+  </header>
+  <main class="wrap">
+    <article class="doc">
+      <h1>Privacy Policy — Video Director Studio</h1>
+      <p class="meta"><strong>Effective Date:</strong> December 12, 2026 &middot; <strong>Operator:</strong> blagoslov333-cloud (<a href="mailto:blagoslov333@gmail.com">blagoslov333@gmail.com</a>)</p>
+
+      <h2>1. Local-First Data Architecture</h2>
+      <p>Video Director Studio runs locally on your personal workstation. We do not operate a centralized SaaS backend tracking your activity, and we never sell, rent, or broker your TikTok profile data or media assets to third parties or advertisers.</p>
+
+      <h2>2. Data Accessed via TikTok APIs</h2>
+      <p>When you sign in through TikTok Login Kit (OAuth 2.0 with PKCE), Video Director Studio accesses only the permissions you authorize:</p>
+      <ul>
+        <li><code>user.info.basic</code>: Displays your connected creator profile name and open identifier inside the desktop app.</li>
+        <li><code>video.upload</code> / <code>video.publish</code>: Transfers creator-approved MP4 videos to your TikTok Inbox Drafts or directly to your profile according to your chosen privacy level and interaction settings.</li>
+        <li>Optional analytics scopes (<code>user.info.stats</code>, <code>video.list</code>, when authorized): Displays profile and video performance metrics locally inside your analytics dashboard.</li>
+      </ul>
+
+      <h2>3. Storage, Security &amp; Data Deletion</h2>
+      <p>OAuth access tokens, refresh tokens, local SQLite metrics databases, and rendered video files reside exclusively on your local disk under <code>~/.video-director-studio/tiktok/</code>. You can permanently delete all local data at any time by removing that directory and revoking Video Director Studio inside TikTok Security &amp; App Permissions.</p>
+
+      <h2>4. Third-Party Services</h2>
+      <p>When you authorize an account or upload a video, Video Director Studio communicates directly from your computer to official TikTok API endpoints (<code>www.tiktok.com</code> and <code>open.tiktokapis.com</code>), governed by TikTok's Privacy Policy.</p>
+
+      <h2>5. Contact</h2>
+      <p>For privacy inquiries or data removal assistance, contact <a href="mailto:blagoslov333@gmail.com">blagoslov333@gmail.com</a>. See also our <a href="./terms.html">Terms of Service</a>.</p>
+    </article>
+  </main>
+  <footer>
+    <div class="wrap footer-row">
+      <div>&copy; 2026 Video Director Studio &middot; Contact: <a href="mailto:blagoslov333@gmail.com">blagoslov333@gmail.com</a></div>
+      <div class="footer-links">
+        <a href="./">Home</a>
+        <a href="./terms.html">Terms of Service</a>
+        <a href="./privacy.html">Privacy Policy</a>
+      </div>
+    </div>
+  </footer>
 </body>
 </html>
