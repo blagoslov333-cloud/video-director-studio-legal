@@ -1,0 +1,193 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Video Director Studio — Desktop Creator Editing & Publishing</title>
+  <style>
+:root {
+  --bg: #0b0e14;
+  --surface: #131823;
+  --surface-2: #19202e;
+  --border: #263044;
+  --text: #eef2f7;
+  --muted: #9aa7bd;
+  --accent: #f59e0b;
+  --accent-soft: rgba(245, 158, 11, 0.14);
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  font: 16px/1.65 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  color: var(--text);
+  background: radial-gradient(circle at 20% 0%, #171f31 0%, var(--bg) 55%);
+  min-height: 100vh;
+}
+a { color: #fbbf24; text-decoration: none; }
+a:hover { text-decoration: underline; }
+.wrap { max-width: 960px; margin: 0 auto; padding: 0 24px; }
+header {
+  border-bottom: 1px solid var(--border);
+  background: rgba(11, 14, 20, 0.9);
+  position: sticky;
+  top: 0;
+  backdrop-filter: blur(8px);
+}
+.nav {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 16px 0;
+}
+.brand {
+  font-weight: 700;
+  font-size: 1.05rem;
+  color: var(--text);
+  letter-spacing: -0.01em;
+}
+.brand span { color: var(--accent); }
+.nav-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  font-size: 0.95rem;
+}
+.nav-links a { color: var(--text); font-weight: 500; }
+.hero { padding: 56px 0 32px; }
+.badge {
+  display: inline-block;
+  padding: 5px 12px;
+  border-radius: 999px;
+  background: var(--accent-soft);
+  color: #fcd34d;
+  border: 1px solid rgba(245, 158, 11, 0.35);
+  font-size: 0.85rem;
+  font-weight: 600;
+  margin-bottom: 16px;
+}
+h1 {
+  font-size: clamp(1.9rem, 4vw, 2.75rem);
+  line-height: 1.15;
+  margin: 0 0 16px;
+  letter-spacing: -0.02em;
+}
+.lead {
+  font-size: 1.12rem;
+  color: var(--muted);
+  max-width: 720px;
+  margin: 0 0 28px;
+}
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 18px;
+  margin: 24px 0 40px;
+}
+.card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  padding: 22px;
+}
+.card h2, .card h3 { margin: 0 0 8px; font-size: 1.08rem; color: var(--text); }
+.card p { margin: 0; color: var(--muted); font-size: 0.95rem; }
+.panel {
+  background: var(--surface-2);
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  padding: 24px;
+  margin: 24px 0 40px;
+}
+.panel h2 { margin: 0 0 12px; font-size: 1.25rem; }
+.panel ul { margin: 0; padding-left: 20px; color: var(--muted); }
+.panel li + li { margin-top: 8px; }
+.doc { padding: 40px 0; max-width: 780px; }
+.doc h1 { font-size: 2rem; margin-bottom: 8px; }
+.doc .meta { color: var(--muted); font-size: 0.95rem; margin-bottom: 28px; }
+.doc h2 { font-size: 1.2rem; margin: 28px 0 8px; color: #fde68a; }
+.doc p, .doc li { color: #d5dce6; }
+code {
+  background: #1c2434;
+  border: 1px solid var(--border);
+  padding: 2px 6px;
+  border-radius: 5px;
+  font-size: 0.9em;
+}
+footer {
+  border-top: 1px solid var(--border);
+  padding: 28px 0 40px;
+  margin-top: 40px;
+  color: var(--muted);
+  font-size: 0.92rem;
+}
+.footer-row {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 14px;
+  align-items: center;
+}
+.footer-links { display: flex; flex-wrap: wrap; gap: 18px; }
+</style>
+</head>
+<body>
+  <header>
+    <div class="wrap nav">
+      <a class="brand" href="./">Video Director <span>Studio</span></a>
+      <nav class="nav-links" aria-label="Primary">
+        <a href="./" aria-current="page">Overview</a>
+        <a href="./terms.html">Terms of Service</a>
+        <a href="./privacy.html">Privacy Policy</a>
+        <a href="https://github.com/blagoslov333-cloud/video-director-studio-legal" target="_blank" rel="noopener">Source Repository</a>
+      </nav>
+    </div>
+  </header>
+  <main class="wrap">
+    <section class="hero">
+      <div class="badge">Desktop Application &middot; Local-First Creator Workflow</div>
+      <h1>Edit vertical videos locally. Publish with full creator control.</h1>
+      <p class="lead">
+        <strong>Video Director Studio</strong> is a desktop post-production and creator publishing suite.
+        Creators master 9:16 vertical cuts, normalize audio to -14 LUFS, inspect pre-flight checks,
+        and send approved drafts or direct posts to their own connected TikTok account.
+      </p>
+    </section>
+
+    <section class="grid" aria-label="Core Features">
+      <article class="card">
+        <h3>1. Local Rough-Cut Mastering</h3>
+        <p>Automated jump-cut trimming, 1080&times;1920 vertical framing, faststart MP4 packaging, and -14 LUFS broadcast loudness normalization.</p>
+      </article>
+      <article class="card">
+        <h3>2. Creator Review Before Upload</h3>
+        <p>Every rendered clip stays in a local approval queue with technical pre-flight checks, caption editing, privacy selection, and commercial disclosures.</p>
+      </article>
+      <article class="card">
+        <h3>3. Official TikTok API Integration</h3>
+        <p>Connects via TikTok Login Kit OAuth2 (PKCE) and uses the Content Posting API for Inbox Drafts or Creator-configured Direct Posting.</p>
+      </article>
+    </section>
+
+    <section class="panel" aria-label="Platform & Compliance Architecture">
+      <h2>Security, Privacy &amp; Creator Control</h2>
+      <ul>
+        <li><strong>Local OAuth Token Storage:</strong> Access and refresh tokens remain stored strictly on the creator's desktop workstation outside source control.</li>
+        <li><strong>Dynamic Creator Settings:</strong> Direct posting queries live creator capabilities and requires explicit creator selection of privacy level and interaction toggles without preselected defaults.</li>
+        <li><strong>Zero Unauthorized Watermarks or Selling of Data:</strong> Exports remain 100% owned by the creator, with transparent <a href="./terms.html">Terms of Service</a> and <a href="./privacy.html">Privacy Policy</a>.</li>
+      </ul>
+    </section>
+  </main>
+  <footer>
+    <div class="wrap footer-row">
+      <div>&copy; 2026 Video Director Studio &middot; Contact: <a href="mailto:blagoslov333@gmail.com">blagoslov333@gmail.com</a></div>
+      <div class="footer-links">
+        <a href="./">Home</a>
+        <a href="./terms.html">Terms of Service</a>
+        <a href="./privacy.html">Privacy Policy</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
