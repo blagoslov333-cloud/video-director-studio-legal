@@ -5,22 +5,181 @@
   <meta name="viewport" content="width=device-width,initial-scale=1">
   <title>Terms of Service — Video Director Studio</title>
   <style>
-    body{font:16px/1.6 system-ui,-apple-system,sans-serif;max-width:760px;margin:48px auto;padding:0 20px;color:#111827;background:#ffffff}
-    h1{font-size:1.85rem;margin-bottom:.25rem}
-    h2{font-size:1.15rem;margin-top:1.75rem}
-    .meta{color:#4b5563;font-size:.95rem;margin-bottom:1.5rem}
-    code{background:#f3f4f6;padding:2px 6px;border-radius:4px}
-  </style>
+:root {
+  --bg: #0b0e14;
+  --surface: #131823;
+  --surface-2: #19202e;
+  --border: #263044;
+  --text: #eef2f7;
+  --muted: #9aa7bd;
+  --accent: #f59e0b;
+  --accent-soft: rgba(245, 158, 11, 0.14);
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  font: 16px/1.65 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  color: var(--text);
+  background: radial-gradient(circle at 20% 0%, #171f31 0%, var(--bg) 55%);
+  min-height: 100vh;
+}
+a { color: #fbbf24; text-decoration: none; }
+a:hover { text-decoration: underline; }
+.wrap { max-width: 960px; margin: 0 auto; padding: 0 24px; }
+header {
+  border-bottom: 1px solid var(--border);
+  background: rgba(11, 14, 20, 0.9);
+  position: sticky;
+  top: 0;
+  backdrop-filter: blur(8px);
+}
+.nav {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 16px 0;
+}
+.brand {
+  font-weight: 700;
+  font-size: 1.05rem;
+  color: var(--text);
+  letter-spacing: -0.01em;
+}
+.brand span { color: var(--accent); }
+.nav-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  font-size: 0.95rem;
+}
+.nav-links a { color: var(--text); font-weight: 500; }
+.hero { padding: 56px 0 32px; }
+.badge {
+  display: inline-block;
+  padding: 5px 12px;
+  border-radius: 999px;
+  background: var(--accent-soft);
+  color: #fcd34d;
+  border: 1px solid rgba(245, 158, 11, 0.35);
+  font-size: 0.85rem;
+  font-weight: 600;
+  margin-bottom: 16px;
+}
+h1 {
+  font-size: clamp(1.9rem, 4vw, 2.75rem);
+  line-height: 1.15;
+  margin: 0 0 16px;
+  letter-spacing: -0.02em;
+}
+.lead {
+  font-size: 1.12rem;
+  color: var(--muted);
+  max-width: 720px;
+  margin: 0 0 28px;
+}
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 18px;
+  margin: 24px 0 40px;
+}
+.card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  padding: 22px;
+}
+.card h2, .card h3 { margin: 0 0 8px; font-size: 1.08rem; color: var(--text); }
+.card p { margin: 0; color: var(--muted); font-size: 0.95rem; }
+.panel {
+  background: var(--surface-2);
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  padding: 24px;
+  margin: 24px 0 40px;
+}
+.panel h2 { margin: 0 0 12px; font-size: 1.25rem; }
+.panel ul { margin: 0; padding-left: 20px; color: var(--muted); }
+.panel li + li { margin-top: 8px; }
+.doc { padding: 40px 0; max-width: 780px; }
+.doc h1 { font-size: 2rem; margin-bottom: 8px; }
+.doc .meta { color: var(--muted); font-size: 0.95rem; margin-bottom: 28px; }
+.doc h2 { font-size: 1.2rem; margin: 28px 0 8px; color: #fde68a; }
+.doc p, .doc li { color: #d5dce6; }
+code {
+  background: #1c2434;
+  border: 1px solid var(--border);
+  padding: 2px 6px;
+  border-radius: 5px;
+  font-size: 0.9em;
+}
+footer {
+  border-top: 1px solid var(--border);
+  padding: 28px 0 40px;
+  margin-top: 40px;
+  color: var(--muted);
+  font-size: 0.92rem;
+}
+.footer-row {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 14px;
+  align-items: center;
+}
+.footer-links { display: flex; flex-wrap: wrap; gap: 18px; }
+</style>
 </head>
 <body>
-<h1>Terms of Service — Video Director Studio</h1>
-<p class="meta"><strong>Effective Date:</strong> December 6, 2026 &middot; <strong>Operator:</strong> blagoslov333-cloud (<a href="mailto:blagoslov333@gmail.com">blagoslov333@gmail.com</a>)</p>
-<h2>1. Overview</h2><p>Video Director Studio is a local-first open-source video editing and creator publishing toolkit that helps authorized TikTok creators prepare video drafts, review retention analytics, and deliver media to their own TikTok account via official TikTok APIs.</p>
-<h2>2. Eligibility &amp; Account Authorization</h2><p>By connecting your TikTok account via TikTok Login Kit, you confirm you own or are authorized to manage that account and agree to comply with TikTok's Terms of Service and Community Guidelines.</p>
-<h2>3. User Content &amp; Ownership</h2><p>You retain 100% ownership over all videos, captions, audio, thumbnails, and metadata processed locally.</p>
-<h2>4. Acceptable Use</h2><p>You agree not to upload unlawful, infringing, or spam content or violate TikTok API policies. No content is published without your explicit approval.</p>
-<h2>5. Termination &amp; Revocation</h2><p>You may revoke access at any time in TikTok app permissions or by removing <code>~/.video-director-studio/tiktok/secrets.json</code>.</p>
-<h2>6. Disclaimer</h2><p>Software is provided &ldquo;AS IS&rdquo; under the MIT License without warranty of any kind.</p>
-<h2>7. Contact</h2><p>Contact: <a href="mailto:blagoslov333@gmail.com">blagoslov333@gmail.com</a></p>
+  <header>
+    <div class="wrap nav">
+      <a class="brand" href="./">Video Director <span>Studio</span></a>
+      <nav class="nav-links" aria-label="Primary">
+        <a href="./">Overview</a>
+        <a href="./terms.html" aria-current="page">Terms of Service</a>
+        <a href="./privacy.html">Privacy Policy</a>
+        <a href="https://github.com/blagoslov333-cloud/video-director-studio-legal" target="_blank" rel="noopener">Source Repository</a>
+      </nav>
+    </div>
+  </header>
+  <main class="wrap">
+    <article class="doc">
+      <h1>Terms of Service — Video Director Studio</h1>
+      <p class="meta"><strong>Effective Date:</strong> December 12, 2026 &middot; <strong>Operator:</strong> blagoslov333-cloud (<a href="mailto:blagoslov333@gmail.com">blagoslov333@gmail.com</a>)</p>
+
+      <h2>1. Overview</h2>
+      <p>Video Director Studio is a local-first desktop video editing, mastering, and creator publishing application that enables authorized creators to prepare vertical video exports and upload content to their connected TikTok account via official TikTok APIs.</p>
+
+      <h2>2. Eligibility &amp; Account Authorization</h2>
+      <p>By connecting your account through TikTok Login Kit, you confirm that you own or have explicit authority to manage that TikTok account and agree to comply with TikTok's Terms of Service, Community Guidelines, and Content Sharing policies.</p>
+
+      <h2>3. Creator Ownership &amp; Content Control</h2>
+      <p>You retain 100% ownership and intellectual property rights over all media files, captions, audio, thumbnails, and project metadata processed in Video Director Studio. No video is uploaded or posted without explicit creator confirmation, and privacy settings, audience visibility, and commercial content disclosures remain under your control prior to upload.</p>
+
+      <h2>4. Acceptable Use</h2>
+      <p>You agree not to use Video Director Studio to distribute unlawful, infringing, misleading, or spam content, manipulate engagement metrics, or circumvent platform rate limits or moderation policies.</p>
+
+      <h2>5. Revocation &amp; Termination</h2>
+      <p>You may disconnect your TikTok account at any time by revoking permissions inside your TikTok app settings and deleting your local credential vault (<code>~/.video-director-studio/tiktok/secrets.json</code>).</p>
+
+      <h2>6. Disclaimer</h2>
+      <p>This software is distributed under the MIT License on an &ldquo;AS IS&rdquo; basis without warranties of any kind. Use of TikTok API endpoints remains subject to TikTok platform availability and policies.</p>
+
+      <h2>7. Contact</h2>
+      <p>Questions about these Terms of Service may be sent to <a href="mailto:blagoslov333@gmail.com">blagoslov333@gmail.com</a>. See also our <a href="./privacy.html">Privacy Policy</a>.</p>
+    </article>
+  </main>
+  <footer>
+    <div class="wrap footer-row">
+      <div>&copy; 2026 Video Director Studio &middot; Contact: <a href="mailto:blagoslov333@gmail.com">blagoslov333@gmail.com</a></div>
+      <div class="footer-links">
+        <a href="./">Home</a>
+        <a href="./terms.html">Terms of Service</a>
+        <a href="./privacy.html">Privacy Policy</a>
+      </div>
+    </div>
+  </footer>
 </body>
 </html>
